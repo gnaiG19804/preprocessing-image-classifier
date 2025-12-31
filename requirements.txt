@@ -1,0 +1,10 @@
+torchvision
+pillow
+ipykernel
+torch
+open-clip-torch
+matplotlib
+clip
+transformers
+pyyaml
+ultralytics
